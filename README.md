@@ -4,7 +4,7 @@ My buddy [Jake](https://github.com/jjak415) and I got obsessed w/ "House of Leav
 
 We started by using Tessaract OCR (shout out to `jbarlow83/ocrmypdf` - this Docker image did all of the legwork for us. Although, you could probably use something like Google Drive's built in OCR enricher) against our PDF version of the book & then had Claude Opus 4.5 (using Cursor, my weapon of choice right now) assist us with testing different theories we had.
 
-The book is amazing, go buy it: https://www.penguinrandomhouse.com/books/36526/house-of-leaves-by-mark-z-danielewski/
+The book is amazing, [go buy it](https://www.penguinrandomhouse.com/books/36526/house-of-leaves-by-mark-z-danielewski/). If you need help purchasing the book, hit us up and we'll see what we can do - we hope everyone can have as good of a time diving into this experimental masterpiece as we did.
 
 This repo is mainly for us to keep track of what we've tested - enjoy!
 
@@ -46,7 +46,7 @@ hol_ocr_scripts/
 │   └── pattern_analysis.txt       # Pattern findings
 │
 └── data/                          # 📦 DATA FILES
-    ├── HOL_OCR.pdf                # Source PDF (place your OCR'd PDF here)
+    ├── HOL_OCR.pdf                # Source PDF (place your OCR'd PDF here) - removed for copyright reasons ofc.
     ├── page_map.json              # Maps sequence position → PDF page number
     └── source_words.json          # Original words that form each acrostic letter
 ```
